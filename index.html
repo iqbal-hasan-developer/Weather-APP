@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <script src="script.js" defer></script>
+  
+  <title>Frontend Mentor | Weather app</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <a href="#main" class="visually-hidden skip-link">Skip tp main content</a>
+
+  <header class="header wrapper">
+    <div class="header-content">
+      <a href="/" class="header-home-link">
+        <img class="header-logo" src="assets/images/logo.svg" alt="Weather Now home" width="197" height="40">
+      </a>
+  
+      <select class="dropdown header-dropdown" name="units" id="ddlunits">
+        <option value="">Units</option>
+        <option value="C">&deg;C</option>
+        <option value="F">&deg;F</option>
+      </select>
+    </div>
+  </header>
+
+  <main id="main" class="main wrapper">
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">How's the sky looking today?</h1>
+  
+        <div class="hero-search">
+          <input class="hero-textbox" type="text" name="search" id="textSearch" placeholder="Search for a place...">
+          <button id="btnSearch" class="hero-button" type="submit">Search</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="dashboard">
+      <section class="current">
+        <h2 class="visually-hidden">Current location weather</h2>
+  
+          <div class="current-weather">
+            <div class="current-location">
+              <div id="dvCityCountry" class="current-city"></div>
+              <div id="dvCurrDate" class="current-date">Tuesday, Oct 21, 2025</div>
+            </div>
+              <div class="current-info">
+                <img class="current-icon" src="assets/images/icon-sunny.webp" alt="" width="120" height="120">
+                <div class="current-temp"><span id="dvCurrTemp">20</span></div>
+              </div>
+            
+          </div>
+    
+          <div class="current-conditions">
+            <div class="current-condition block">
+              <p class="current-condition-title">Feels Like</p>
+              <p id="pFeelsLike" class="current-condition-value">&deg;</p>
+            </div>
+              
+    
+            <div class="current-condition block">
+              <p class="current-condition-title">Humidity</p>
+              <p class="current-condition-value"><span id="pHumidity"></span>%</p>
+            </div>
+    
+            <div class="current-condition block">
+              <p class="current-condition-title">Wind</p>
+              <p class="current-condition-value"><span id="pWind"></span> km/h</p>
+            </div>
+    
+            <div class="current-condition block">
+              <p class="current-condition-title">Precipitation</p>
+              <p class="current-condition-value"><span id="pPrecipitation"></span> mm</p>
+            </div>
+              
+          </div>
+      </section>  
+  
+  
+      <section class="daily">
+        <h2 class="section-title daily-title">Daily forecast</h2>
+        <div class="daily-forecast ">
+          <div class="daily-day block">
+            <p class="daily-day-title"><span class="dvDayTitle"></span></p>
+            <img class="daily-day-icon" src="assets/images/icon-rain.webp" width="320" height="320" alt="">
+            <div class="daily-day-temps">
+              <p class="daily-day-high"><span class="dailyDayHigh"></span>&deg;</p>
+              <p class="daily-day-low"><span class="dailyDayLow"></span>&deg;</p>
+            </div>
+          </div>
+          <div class="daily-day block">
+            <p class="daily-day-title"><span class="dvDayTitle"></span></p>
+            <img class="daily-day-icon" src="assets/images/icon-rain.webp" width="320" height="320" alt="">
+            <div class="daily-day-temps">
+              <p class="daily-day-high"><span class="dailyDayHigh"></span>&deg;</p>
+              <p class="daily-day-low"><span class="dailyDayLow"></span>&deg;</p>
+            </div>
+          </div>
+          <div class="daily-day block">
+            <p class="daily-day-title"><span class="dvDayTitle"></span></p>
+            <img class="daily-day-icon" src="assets/images/icon-rain.webp" width="320" height="320" alt="">
+            <div class="daily-day-temps">
+              <p class="daily-day-high"><span class="dailyDayHigh"></span>&deg;</p>
+              <p class="daily-day-low"><span class="dailyDayLow"></span>&deg;</p>
+            </div>
+          </div>
+          <div class="daily-day block">
+            <p class="daily-day-title"><span class="dvDayTitle"></span></p>
+            <img class="daily-day-icon" src="assets/images/icon-rain.webp" width="320" height="320" alt="">
+            <div class="daily-day-temps">
+              <p class="daily-day-high"><span class="dailyDayHigh"></span>&deg;</p>
+              <p class="daily-day-low"><span class="dailyDayLow"></span>&deg;</p>
+            </div>
+          </div>
+          <div class="daily-day block">
+            <p class="daily-day-title"><span class="dvDayTitle"></span></p>
+            <img class="daily-day-icon" src="assets/images/icon-rain.webp" width="320" height="320" alt="">
+            <div class="daily-day-temps">
+              <p class="daily-day-high"><span class="dailyDayHigh"></span>&deg;</p>
+              <p class="daily-day-low"><span class="dailyDayLow"></span>&deg;</p>
+            </div>
+          </div>
+          <div class="daily-day block">
+            <p class="daily-day-title"><span class="dvDayTitle"></span></p>
+            <img class="daily-day-icon" src="assets/images/icon-rain.webp" width="320" height="320" alt="">
+            <div class="daily-day-temps">
+              <p class="daily-day-high"><span class="dailyDayHigh"></span>&deg;</p>
+              <p class="daily-day-low"><span class="dailyDayLow"></span>&deg;</p>
+            </div>
+          </div>
+          <div class="daily-day block">
+            <p class="daily-day-title"><span class="dvDayTitle"></span></p>
+            <img class="daily-day-icon" src="assets/images/icon-rain.webp" width="320" height="320" alt="">
+            <div class="daily-day-temps">
+              <p class="daily-day-high"><span class="dailyDayHigh"></span>&deg;</p>
+              <p class="daily-day-low"><span class="dailyDayLow"></span>&deg;</p>
+            </div>
+          </div>
+        </div>
+      </section>
+  
+  
+      <section class="hourly">
+        <div class="hourly-content">
+          <div class="hourly-header">
+            <h2 class="section-title hourly-title">Hourly forecast</h2>
+            <select class="dropdown" name="hourly-select" id="hourlyDay">
+              <option class="hourly-select-day" value="Tuesday">Tuesday</option>
+              <option class="hourly-select-day" value="Wednesday">Wednesday</option>
+              <option class="hourly-select-day" value="Thursday">Thursday</option>
+              <option class="hourly-select-day" value="Friday">Friday</option>
+              <option class="hourly-select-day" value="Saturday">Saturday</option>
+              <option class="hourly-select-day" value="Sunday">Sunday</option>
+              <option class="hourly-select-day" value="Monday">Monday</option>
+            </select>
+          </div>
+    
+          <div class="hourly-hours">
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-sunny.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-sunny.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-sunny.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"> PM</p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-sunny.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-sunny.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-sunny.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-fog.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-fog.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-fog.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-fog.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-fog.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+            <div class="hourly-hour">
+              <img class="hourly-hour-icon" src="assets/images/icon-fog.webp" width="40" height="40" alt=""/>
+              <p class="hourly-hour-time"></p>
+              <p class="hourly-hour-temp">&deg;</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>  
+
+
+  </main>
+<!-- 
+  Units
+
+  Switch to Imperial/Metric
+
+  Temperature
+
+  Celsius (°C)
+  Fahrenheit (°F)
+
+  Wind Speed
+
+  km/h
+  mph
+
+  Precipitation
+
+  Millimeters (mm)
+  Inches (in)
+
+  
+
+  Search for a city, e.g., New York
+  Search -->
+
+  
+  <!-- Insert temperature here -->
+
+
+  <!-- Insert humidity here -->
+
+ <!-- Insert wind here -->   
+  
+
+  <!-- Insert precipitation here -->
+
+
+  <!-- Insert daily forecast for the next 7 days here -->
+  <!-- Insert hourly forecast for the selected day here -->
+
+</body>
+</html>
